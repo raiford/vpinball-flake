@@ -29,7 +29,7 @@
       owner = "superhac";
       repo = "vpinfe";
       flake = false;
-      ref = "v2.6.6";
+      ref = "v3.1.0";
     };
 
     vpxtool = {

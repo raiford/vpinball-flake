@@ -42,11 +42,11 @@
     "vpinball": {
       "flake": false,
       "locked": {
-        "lastModified": 1798063702,
-        "narHash": "sha256-AGJ7Ah0YVEnRN4SoHpAwBgaNIVHDiApYcCqKaexkPCY=",
+        "lastModified": 1798115039,
+        "narHash": "sha256-ywu+siDBAO4QiNcLSeAAjQmmtPxw58Y+4iglo/GSPes=",
         "owner": "vpinball",
         "repo": "vpinball",
-        "rev": "5d3551319c57316887233c19af051a94d4d3b0dd",
+        "rev": "60138bc76b95715471d8b8177c59e0c205d5695b",
         "type": "github"
       },
       "original": {

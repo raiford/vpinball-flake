@@ -57,12 +57,11 @@ pythonPackages.buildPythonPackage {
     py7zr
   ];
 
-  # Upstream CI (".github/workflows/build.yml" -> "Set app version from
-  # tag/commit") rewrites common/app_version.py with the release tag; the
-  # AUR package does the same via sed.
+  # Upstream CI (".github/workflows/build.yml" -> "Set VPinFE version from
+  # tag/commit") rewrites common/vpinfe_version.py with the release tag.
   patchPhase = ''
     runHook prePatch
-    sed -i "s/^APP_VERSION = .*$/APP_VERSION = \\\"v${ver}\\\"/" common/app_version.py
+    sed -i "s/^VPINFE_VERSION = .*$/VPINFE_VERSION = \\\"v${ver}\\\"/" common/vpinfe_version.py
     runHook postPatch
   '';
 

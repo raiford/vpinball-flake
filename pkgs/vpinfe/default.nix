@@ -23,7 +23,7 @@ pythonPackages.buildPythonPackage {
 
   # Runtime dependencies.
   #
-  # Python deps mirror upstream requirements.txt (v2.6.6). vpinfe is a
+  # Python deps mirror upstream requirements.txt (v3.1.0). vpinfe is a
   # NiceGUI web app that launches Chromium in --app kiosk mode per monitor
   # (frontend/chromium_manager.py); it does NOT use pywebview/GTK/webkit —
   # those were dependencies of the pre-2.0 pywebview architecture.
@@ -49,12 +49,17 @@ pythonPackages.buildPythonPackage {
     olefile
     pynput
     nicegui
+    markdown2
     platformdirs
+    packaging
     pillow
     qrcode
     psutil
     rarfile
     py7zr
+    zeroconf
+    jeepney
+    opentelemetry-api
   ];
 
   # Upstream CI (".github/workflows/build.yml" -> "Set VPinFE version from

@@ -20,7 +20,7 @@
 
     bgfx-cmake = {
       type = "tarball";
-      url = "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.175.9682-625/bgfx.cmake.v1.175.9682-625.tar.gz";
+      url = "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.178.9699-627/bgfx.cmake.v1.178.9699-627.tar.gz";
       flake = false;
     };
 
@@ -29,7 +29,7 @@
       owner = "superhac";
       repo = "vpinfe";
       flake = false;
-      ref = "v3.1.0";
+      ref = "v3.4.0";
     };
 
     vpxtool = {

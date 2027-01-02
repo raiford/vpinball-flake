@@ -3,23 +3,23 @@
     "bgfx-cmake": {
       "flake": false,
       "locked": {
-        "lastModified": 1796948531,
-        "narHash": "sha256-9uIUIMmqUneFo/LrYrOIHbf6hijwkkbqaq25gfjXvXo=",
+        "lastModified": 1797549673,
+        "narHash": "sha256-Oz8COL7DIVsun+U1f1CXe271yYLeLIORMzQX5i1gUyU=",
         "type": "tarball",
-        "url": "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.175.9682-625/bgfx.cmake.v1.175.9682-625.tar.gz"
+        "url": "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.178.9699-627/bgfx.cmake.v1.178.9699-627.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.175.9682-625/bgfx.cmake.v1.175.9682-625.tar.gz"
+        "url": "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.178.9699-627/bgfx.cmake.v1.178.9699-627.tar.gz"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798707818,
+        "narHash": "sha256-TbqgSnCgbXo0j6r/7eFWSHj5cYQFL4CGfG7kNivfRgU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "11059ad89cac3bcc4be50a035eeceb52e0545eec",
         "type": "github"
       },
       "original": {
@@ -42,11 +42,11 @@
     "vpinball": {
       "flake": false,
       "locked": {
-        "lastModified": 1798115039,
-        "narHash": "sha256-ywu+siDBAO4QiNcLSeAAjQmmtPxw58Y+4iglo/GSPes=",
+        "lastModified": 1798847153,
+        "narHash": "sha256-FOaSeGRQcF3xGn3YBvvLIv2M3fHNcLlPPmdpFH/8Ilg=",
         "owner": "vpinball",
         "repo": "vpinball",
-        "rev": "60138bc76b95715471d8b8177c59e0c205d5695b",
+        "rev": "6b6a27d236d68aa81aa5003f5be901dfde6e4e41",
         "type": "github"
       },
       "original": {
@@ -58,16 +58,16 @@
     "vpinfe": {
       "flake": false,
       "locked": {
-        "lastModified": 1797783061,
-        "narHash": "sha256-WmAP9NF0lppQHHBgsq5/t1uW9V9AmeSTi3aajasJhqQ=",
+        "lastModified": 1798836695,
+        "narHash": "sha256-ea9nu+8kqnFGG5pwa92qp4AyLOf4L8DlwnjfvU7vT8E=",
         "owner": "superhac",
         "repo": "vpinfe",
-        "rev": "3210e2fe8587b6008a6d65ea677a765f63dc6a22",
+        "rev": "4b60fccc2e46455c3beeeda96488a731dd1edf92",
         "type": "github"
       },
       "original": {
         "owner": "superhac",
-        "ref": "v3.1.0",
+        "ref": "v3.4.0",
         "repo": "vpinfe",
         "type": "github"
       }
